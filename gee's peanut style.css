@@ -1,0 +1,80 @@
+body{
+    margin: 0;
+    font-family: 'Segoe UI', Sans-serif;
+    background: #fdf6e3;
+    color: #333
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: #8B4513;
+    color: white;
+}
+
+.logo{
+    font-size: 25px;
+    font-style: var(#fdf6e3);
+
+}
+
+nav a{
+    color: white;
+    margin-left: 20px;
+    font-size: large;
+    text-decoration: none;
+}
+
+.hero{
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(to right), (#d2691e ,#8B4513);
+    color: black;
+}
+
+.section{ 
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.card{
+    background-color: whitesmoke;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    align-items: center;
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #8B4513;
+    color: whitesmoke;
+    text-decoration: none;
+    border-radius: 5px;
+
+}
+
+.btn:hover{
+    background: #a0522d;
+
+}
+
+.small{
+    font-size: 14px;
+}
+
+.contact{
+    background: #fff3cd;
+    text-align: center;
+}
+
+footer{
+    text-align: center;
+    padding: 15px;
+    background: #8B4513;
+    color: white;
+}
